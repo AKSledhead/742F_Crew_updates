@@ -1,4 +1,13 @@
-﻿1.0.1
+﻿1.0.2
+- Added: Native Felis 747-200F EFB integration (sharper high-resolution display and direct interactive controls) for upcoming Felis 1.3.3 F builds while keeping full compatibility with 1.3.2
+- Changed: Reduced cockpit tablet bloom on bright text and buttons without dimming the rest of the screen
+- Changed: Landing lights and 10,000 ft descent configuration now use 10,000 ft above field elevation (up to 18,000 ft MSL) at high-altitude airports so lights turn on early enough on approach into fields like Quito, Bogota, and La Paz
+- Fixed: Stabilized approach monitor now scales its sink-rate limit with groundspeed, trusts barometric height above touchdown over mountainous terrain, uses standard 1-dot localizer/glideslope stability bounds, and logs the exact reason whenever an approach is called unstable
+- Fixed: Multi-choice crew prompts (such as Cargo door normal power / Wait, Ground power / APU power, and Secure options) now show their answer buttons directly under the step card on the Checklist tab as well as the Flight tab
+- Fixed: Checklist items now stay highlighted until the crew finish speaking the response before checking off and moving to the next item
+- Fixed: SkunkCrafts Updater configuration so updates preserve your settings and log files
+
+1.0.1
 - The panel and the log say "airplane", as the manual does
 - Settings -> Crew now opens grouped checklist panels for First officer, Flight engineer, and Callouts, with individual switches for lights, signs, transponder / TCAS, autobrake, altimeters, weather radar tilt, departure gear and flaps, after-landing cleanup, engine start, APU, fuel management, packs and bleeds, ice protection, and callout groups, plus All on / All off controls (direct voice orders still work when an automatic switch is off)
 - Retract flaps on climb and go-around now defaults to Off for new installs (existing saved settings are kept); existing installs see a one-time Settings updated card pointing to Settings -> Crew

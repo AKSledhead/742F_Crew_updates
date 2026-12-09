@@ -1,7 +1,7 @@
-64/lin.xpl|9109656
-64/mac.xpl|13002016
-64/win.xpl|6079488
-changelog.txt|5931
+64/lin.xpl|9146712
+64/mac.xpl|13021456
+64/win.xpl|6100480
+changelog.txt|7206
 LICENSE.txt|1280
 speech/lin/libvosk.so|25986496
 speech/mac/libvosk.dylib|12533472
