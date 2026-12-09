@@ -9,6 +9,7 @@ SkunkCrafts Updater downloads them from here.
 own updates when it is.
 
 This repository holds the released plugin only, not its source.
+Copyright (c) 2026 Magnolia Aero. All rights reserved. See `LICENSE.txt`.
 
 ## Where it installs
 
