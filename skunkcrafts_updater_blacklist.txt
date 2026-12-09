@@ -1,3 +1,0 @@
-64/742F_Crew_settings.txt
-64/742F_Crew_settings.txt.bak
-64/742F_Crew.log
