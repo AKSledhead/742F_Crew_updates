@@ -1,4 +1,12 @@
-﻿1.0.2
+﻿1.0.3
+- Changed: Flight engineer now closes all three air conditioning packs for engine start (instead of leaving Pack 2 open) for stronger, quicker starter bleed air, and restores all three packs after start
+- Changed: In-flight nacelle anti-ice now sets engine ignition to FLT START first, turns nacelle anti-ice on, and returns ignition to OFF once the engines stabilize
+- Changed: Wing lights now default to Off for new installs (can still be turned on under Settings → Crew → First officer)
+- Fixed: Crew settings popups (First officer, Flight engineer, Callouts) and the Report a problem dialog now stay centered and sized inside the 742F Crew floating window instead of opening off-window where clicks could not reach Done
+- Fixed: Flight engineer now reliably sets pressurization flight altitude on the ground (both with a SimBrief plan and when dialing MCP altitude without one) and sets landing field altitude before descent even when First Officer flows are off
+- Fixed: Localizer capture and deviation callouts now require an inbound heading toward the front course so flying downwind or outbound past the beam no longer triggers false calls
+
+1.0.2
 - Added: Native Felis 747-200F EFB integration (sharper high-resolution display and direct interactive controls) for upcoming Felis 1.3.3 F builds while keeping full compatibility with 1.3.2
 - Changed: Reduced cockpit tablet bloom on bright text and buttons without dimming the rest of the screen
 - Changed: Landing lights and 10,000 ft descent configuration now use 10,000 ft above field elevation (up to 18,000 ft MSL) at high-altitude airports so lights turn on early enough on approach into fields like Quito, Bogota, and La Paz
