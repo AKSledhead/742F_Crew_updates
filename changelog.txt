@@ -1,4 +1,30 @@
-﻿1.0.3
+﻿1.0.4
+- Added: Unified Modern Avionics section under Settings → Modern Avionics for the optional Magnolia Aero 742 Crew: Modern Avionics retrofit (EADI/EHSI, Standby EADI, and Center Pedestal 3rd FMS), with collapsible groups for Flight Deck Equipment (including automatic CIVA INS / LTN-92 3rd FMS hiding), EFIS & Guidance Behavior (including CDU Screen Delay), Datalink & Route Uplink (Hoppie, SayIntentions.AI, BeyondATC, Weather Source, Import SID/STAR on Uplink, and SimBrief Pilot ID sync), and Aircraft Integration (Install/Repair Retrofit and Restore Classic)
+- Added: First-Time Setup walkthrough that guides new and upgrading pilots through all six Settings pages before clicking Finish Setup (can be re-run anytime under Settings → Display → Run again)
+- Added: Redesigned the Performance Tool window after the Boeing OPT EFB layout with a unified Takeoff | Landing toggle in both Boeing OPT and Classic views, automatic runway intersection selection from X-Plane's airport taxiway network, Airport Info and temporary runway NOTAM shortening popovers, Full/Derate thrust comparison with explicit Rating and N1 DECR readout, Set Bugs on both Takeoff (setting V2 in the autopilot speed window) and Landing, CF6-50E2 Initial Climb Attitude (V2+10 pitch with field elevation and temperature corrections) and Zero Bug speed, expanded takeoff V-speed and field-length charts up to 10,000 ft pressure altitude with slope and wind V1 adjustments, normal Performance Handbook landing climb limits, operational landing distances for all four braking modes (MAX MAN, MAX AUTO, MED, and MIN) in feet or meters, and interactive Takeoff and Landing runway graphics
+- Added: Upgraded American male 1, 2, and 3 voice packs to full human-recorded Studio soundsets (and rebuilt the six male Studio packs to fix pronunciation and clipped callouts)
+- Added: Autopilot and autothrottle master switch and condensed sub-options (Crew fly the climb, Auto step climbs, Slow down in turbulence, Follow TOGA on go-around) under Settings → Crew → First officer so you can disable all FO autopilot, autothrottle, and EPRL actions in one click
+- Added: Engine start sequence is now configurable between 4-3-2-1 (default), 4-1-2-3, and 4-1-3-2 under Settings → Crew → Flight engineer
+- Added: First officer now retracts the flap lever to UP during powered preflight if the airplane loads with flaps extended
+- Added: First officer now turns strobes and all four landing lights on when crossing a runway during taxi-out or taxi-in, and returns to normal taxi lighting once clear
+- Added: First officer now calls "Nav switches are on radio, not INS." while taxiing if INS departure is selected and either nav/radio switch is still on Radio
+- Added: Profile card now shows Planned and Max cruise altitude (from the CF6-50E2 altitude capability chart) alongside Optimum and Top of descent, and shows climbing to the planned initial cruise level during Climb instead of flagging an immediate step climb
+- Changed: Checklist advances by itself now defaults to Off on new installs
+- Changed: Approach airspeed deviation callout now uses a +/-10 kt window (down to Vref - 5 kt) plus up to +10 kt of gust allowance, and stabilized approach checks now allow Flaps 25 and require brief excursions to persist before calling unstable
+- Fixed: Pressurization flight altitude now holds the sea-level cabin floor (23,860 ft / 0 ft cabin scale) on low-altitude cruises below FL230 instead of dialing a negative cabin altitude
+- Fixed: First officer no longer plays a redundant "My side's all set." callout right before announcing "Preflight's done. Ready for the before-start checklist when you are."
+- Fixed: SayIntentions key row under Settings → Connections now wraps Paste, Save, and Clear cleanly onto a second line on narrower windows so Clear never clips off the right edge
+- Fixed: Flight engineer now reliably calls "Climb thrust set." when setting climb thrust after takeoff (previously missed while the departure was still in the initial climb before after-takeoff cleanup finished)
+- Fixed: Automatic climb now engages the autopilot and flies the climb at 1,200 ft AGL out of high-altitude airports (such as Quito) even when flaps are not yet retracted to Flaps 5, and respects intermediate level-offs and flap speed limits without overspeeding
+- Fixed: Disconnecting the autopilot briefly mid-climb no longer triggers an early "Established in cruise." callout
+- Fixed: Departure airport and runway fallbacks (Performance Tool, CMA-9000 FMS, and nearest airport) now keep lineup checks and body gear steering disarming working even without a SimBrief flight plan
+- Fixed: Step-climb display now shows the true planned cruise flight level instead of an intermediate waypoint altitude recorded mid-climb
+- Fixed: First officer now slows to and holds turbulence penetration speed during automatic climb when moderate or severe turbulence is encountered, and returns to the climb speed schedule once the air smooths out
+- Fixed: First officer now calls "Localizer alive." and "Glideslope alive." again on a second approach after a go-around
+- Fixed: Engine nacelle anti-ice still turns on automatically during landing rollout in icing conditions without playing the distracting "Icing conditions, anti-ice on." callout on the runway
+- Fixed: Landing airport lookups now run in the background without pausing the simulator, manual CG(%) edits stay locked on Calculate, and the floating window can be dragged by its header and closed safely when popped out
+
+1.0.3
 - Changed: Flight engineer now closes all three air conditioning packs for engine start (instead of leaving Pack 2 open) for stronger, quicker starter bleed air, and restores all three packs after start
 - Changed: In-flight nacelle anti-ice now sets engine ignition to FLT START first, turns nacelle anti-ice on, and returns ignition to OFF once the engines stabilize
 - Changed: Wing lights now default to Off for new installs (can still be turned on under Settings → Crew → First officer)
