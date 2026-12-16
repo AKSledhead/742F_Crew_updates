@@ -1,4 +1,11 @@
-﻿1.0.5
+﻿1.0.6
+- Added: Cooperative climb, cruise, step-climb, and descent support when flying with Delco PMS or CMA-9000 VNAV in Modern Avionics, yielding pitch and thrust control while continuing lights, altimeter, and configuration duties
+- Changed: Settings → Modern Avionics now opens the native Modern Avionics Settings window (and available EFIS Control Panel / PMS CDU pop-outs) directly instead of duplicating settings across both plugins
+- Fixed: Flight engineer fuel management now reads the flap handle reliably on takeoff and approach, holding takeoff fuel feed until flaps are retracted and switching to Tank to Engine when flaps are extended for landing
+- Fixed: First officer "Flaps 1, Green Light" callout now reads the flap handle reliably during climb-out
+- Fixed: Arrival QNH and transition level loaded from SimBrief and destination weather before starting the crew are now preserved for the flight instead of being flagged as stale at transition level
+
+1.0.5
 - Added: First officer radio altitude callouts ("One hundred", "Fifty", "Forty", "Thirty", "Twenty", "Ten") during landing approach, enabled by default with a toggle under Settings → Crew → Callouts and newly recorded Studio voice lines across all voice packs
 - Added: Primary Attitude selector (Classic / EADI) under Settings → Modern Avionics → Flight Deck Equipment so you can keep the original analog ADI on top with the digital EHSI below
 - Added: Set Bugs and Set Trim quick-action buttons beside Calculate at the bottom of the Boeing OPT Takeoff Performance page
