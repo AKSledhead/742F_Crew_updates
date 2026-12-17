@@ -1,4 +1,11 @@
-﻿1.0.6
+﻿1.1.0
+- Expanded Flight Engineer and First Officer preflight system tests (fire, smoke, lights, warnings, radar, TCAS, and panel gauges)
+- Added a "Preflight system tests" option under Settings > Crew (on by default)
+- Added a Penny & Giles EIDS preflight check when EIDS is installed
+- Prevented false crew fire, smoke, and abnormal callouts during crew or manual cockpit tests
+- Added natural, varied crew timing across panel flows and tests instead of fixed intervals
+
+1.0.6
 - Added: Cooperative climb, cruise, step-climb, and descent support when flying with Delco PMS or CMA-9000 VNAV in Modern Avionics, yielding pitch and thrust control while continuing lights, altimeter, and configuration duties
 - Changed: Settings → Modern Avionics now opens the native Modern Avionics Settings window (and available EFIS Control Panel / PMS CDU pop-outs) directly instead of duplicating settings across both plugins
 - Fixed: Flight engineer fuel management now reads the flap handle reliably on takeoff and approach, holding takeoff fuel feed until flaps are retracted and switching to Tank to Engine when flaps are extended for landing
