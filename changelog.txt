@@ -1,4 +1,12 @@
-﻿1.1.0
+﻿1.2.0
+- Added a "Next crew step / checklist" keybind command (plus "Confirm current checklist item" and "Start engines") so you can advance checklists and phases without opening the EFB
+- Added an "Extend flaps on approach" option under Settings > Crew > First officer (off by default) that extends flaps step by step on speed and waits for gear down before Flaps 25 and 30
+- Added an in-sim "Update available" notice when a newer version of 742F Crew is live
+- Changed the After Landing flow to keep the transponder on Mode C (XPDR) during taxi-in so ATC keeps seeing you, and moved transponder STBY to Secure Cockpit at the gate
+- Fixed the Flight Engineer leaving Electric Hydraulic Pump #4 off if a GPU-to-APU or normal-power bus transfer dropped it during Before Start
+- Fixed false "Localizer captured." and "Glideslope captured." callouts when crossing an ILS beam in INS or HDG mode or above approach altitude
+
+1.1.0
 - Expanded Flight Engineer and First Officer preflight system tests (fire, smoke, lights, warnings, radar, TCAS, and panel gauges)
 - Added a "Preflight system tests" option under Settings > Crew (on by default)
 - Added a Penny & Giles EIDS preflight check when EIDS is installed
