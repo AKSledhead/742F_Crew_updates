@@ -1,4 +1,19 @@
-﻿1.2.0
+﻿1.3.0
+- Added automatic Felis EFB weight unit sync (Auto, ft / lb, m / kg) and live engine type detection across performance calculations and engine start
+- Added a 3-way Checklist voice option (Full, Short, Silent) under Settings > Crew
+- Added a plain-English "Waiting on" note beneath held checklist items so you can see right away what the crew need before moving on
+- Added automatic return to the Flight page shortly after a checklist finishes
+- Added one-click Takeoff and Landing OPT shortcuts, a subtle Performance due indicator on the left rail, a "Done: Flight" button in OPT, and a highlighted rating badge beside TO N1
+- Added automatic airborne collapse for the SimBrief OFP card, a slimmer tablet Flight Progress strip, and collapsible briefing text on the Performance page
+- Added double-click protection on phase action buttons so a quick double-click on Cleared to Push cannot immediately trigger Start Engines
+- Added a live countdown timer during APU cooldown and spool-down
+- Changed First Officer gear cleanup to move the landing gear handle to OFF as soon as the gear is up and all gear lights are out, instead of waiting for climb thrust or flap retraction
+- Improved automatic anti-ice with X-Plane 12 cloud/precipitation look-ahead and manual pilot override protection so the Flight Engineer will not shut off engine anti-ice you turned on in icing temperatures
+- Fixed CF6-50E2 takeoff N1 calculations to match the aircraft's live engine limit gauge
+- Fixed First Officer approach flaps extending during a missed-approach climb and improved the Next Crew Step keybind during taxi
+- Fixed American voice callouts where Flaps 20 said "flaps thirty", "140" had trailing audio, and cleaned up minor end-of-clip audio artifacts across voice packs
+
+1.2.0
 - Added a "Next crew step / checklist" keybind command (plus "Confirm current checklist item" and "Start engines") so you can advance checklists and phases without opening the EFB
 - Added an "Extend flaps on approach" option under Settings > Crew > First officer (off by default) that extends flaps step by step on speed and waits for gear down before Flaps 25 and 30
 - Added an in-sim "Update available" notice when a newer version of 742F Crew is live
