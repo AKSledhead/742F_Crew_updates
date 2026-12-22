@@ -1,4 +1,17 @@
-﻿1.3.1
+﻿1.4.0
+- Added: Full Flight Engineer support for the optional 4-Reserve fuel tank retrofit (Reserve Tanks 2 & 3), including flaps-up transfer, lateral balance monitoring, 342 kt speed protection, and after-landing valve closure
+- Added: Flight-page Reserve 2 & 3 fuel card with Fill, Match SimBrief (following the Boeing 747-200 loading order and rebalancing the center wing tank), and Empty controls, plus live transfer progress and 342 kt overspeed alerts
+- Added: Automatic Captain and First Officer airspeed indicator NORM / AUX FUEL (342 kt) selector switching in preflight and automatic reset to NORM once Reserve 2 & 3 empty
+- Added: Guided emergency fuel jettison on the Profile page with live flow rate, time remaining, lateral balance protection, and automatic shutoff at target landing weight
+- Added: Oceanic waypoint and fuel score tracker with a 5-minute position-report heads-up
+- Added: Live weight and balance drift alert on the Flight page with one-click Takeoff OPT recalculation after late fuel or payload changes
+- Added: Post-flight debrief summary (block times, touchdown sink rate, peak G, and trip fuel vs plan) with CSV logbook export
+- Added: BeyondATC ATIS and CPDLC step-climb support, automatically yielding when CMA-9000 handles BeyondATC directly
+- Fixed: Body gear steering disarm callout now announces "Body gear disarmed" on the runway
+- Fixed: Preflight air conditioning setup now leaves Recirculation Fan 1 off by default
+- Fixed: Brief pressurization rate-limit light flickers no longer trigger a false QRH alert
+
+1.3.1
 - Fixed MCP altitude mode switch handling during Delco PMS and CMA-9000 VNAV handoffs, intermediate climb step-ups, and cruise step climbs so the autopilot does not drop into ALT HOLD and disengage PMS or VNAV at level-off
 - Fixed the Flight Engineer after-landing flow to turn AFT cargo heat off independently of First Officer flow settings
 
