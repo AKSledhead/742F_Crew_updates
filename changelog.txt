@@ -1,4 +1,10 @@
-﻿1.4.0
+﻿1.4.1
+- Added: Automatic Felis AutoSave and Manual Save/Load synchronization so reloading a saved Felis flight restores your crew flight phase, completed checklists and flows, SimBrief flight plan and weights, V-speeds, and cruise step-climb and fuel-check state
+- Added: In-cruise Jump-to-Waypoint awareness so repositioning forward along the route re-anchors fuel checks, ETA, and waypoint tracking cleanly without resetting your flight phase
+- Fixed: Heavy Flaps 20 and Flaps 10 departures (Normal and NADP-2) now hold takeoff thrust until Flaps 5 and cap initial climb rate at 800 fpm after acceleration height so the airplane accelerates cleanly instead of pitching steeply into climb thrust at 1,200 ft AGL
+- Fixed: Takeoff and Landing performance calculators and the Approach briefing now sync airport METAR surface wind, temperature, and altimeter instead of reading cruise-altitude air at Top of Descent
+
+1.4.0
 - Added: Full Flight Engineer support for the optional 4-Reserve fuel tank retrofit (Reserve Tanks 2 & 3), including flaps-up transfer, lateral balance monitoring, 342 kt speed protection, and after-landing valve closure
 - Added: Flight-page Reserve 2 & 3 fuel card with Fill, Match SimBrief (following the Boeing 747-200 loading order and rebalancing the center wing tank), and Empty controls, plus live transfer progress and 342 kt overspeed alerts
 - Added: Automatic Captain and First Officer airspeed indicator NORM / AUX FUEL (342 kt) selector switching in preflight and automatic reset to NORM once Reserve 2 & 3 empty
