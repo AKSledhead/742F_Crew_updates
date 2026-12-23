@@ -3,6 +3,10 @@
 - Added: In-cruise Jump-to-Waypoint awareness so repositioning forward along the route re-anchors fuel checks, ETA, and waypoint tracking cleanly without resetting your flight phase
 - Fixed: Heavy Flaps 20 and Flaps 10 departures (Normal and NADP-2) now hold takeoff thrust until Flaps 5 and cap initial climb rate at 800 fpm after acceleration height so the airplane accelerates cleanly instead of pitching steeply into climb thrust at 1,200 ft AGL
 - Fixed: Takeoff and Landing performance calculators and the Approach briefing now sync airport METAR surface wind, temperature, and altimeter instead of reading cruise-altitude air at Top of Descent
+- Changed: Auto step climbs now use the +/-1,000 ft midpoint rule (stepping up once true optimum reaches 1,000 ft below the next hemispheric level and within the cruise thrust ceiling), and the Profile page displays true weight-optimum altitude
+- Changed: Takeoff settings Departure nav button now auto-labels as FMS or INS based on the installed navigation system
+- Changed: Flight Engineer panel background lighting now turns off from taxi-out through taxi-in for a darker flight deck while keeping integral gauge lighting on
+- Fixed: Body gear steering no longer disarms prematurely on breakaway thrust before turning onto the runway; it now waits until aligned within 10 degrees of runway heading
 
 1.4.0
 - Added: Full Flight Engineer support for the optional 4-Reserve fuel tank retrofit (Reserve Tanks 2 & 3), including flaps-up transfer, lateral balance monitoring, 342 kt speed protection, and after-landing valve closure
