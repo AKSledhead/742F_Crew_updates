@@ -7,6 +7,12 @@
 - Changed: Takeoff settings Departure nav button now auto-labels as FMS or INS based on the installed navigation system
 - Changed: Flight Engineer panel background lighting now turns off from taxi-out through taxi-in for a darker flight deck while keeping integral gauge lighting on
 - Fixed: Body gear steering no longer disarms prematurely on breakaway thrust before turning onto the runway; it now waits until aligned within 10 degrees of runway heading
+- Added: One-click Load into airplane button on the SimBrief OFP card to send payload and block fuel directly to Felis Fast Load (including Reserve 2 & 3 when equipped)
+- Added: First Officer visual CMA-9000 right-CDU and Delco PMS programming from the SimBrief OFP card (with optional Captain EXEC pause, live progress banner, and Cancel control) when Modern Avionics is installed
+- Added: Cruise arrival weather watch that alerts on deterioration into IFR or LIFR and refreshes Landing performance weather without changing planned landing weight
+- Added: Modern Avionics Flight-page status card for unread CMA-9000 CPDLC and ACARS alerts, 3-channel autoland status (LAND 2, LAND 3, ROLLOUT, and downgrade warnings), PMS and VNAV alerts, and EIDS engine exceedances, plus 4-Column FMA and Save Layout to Livery controls in Settings
+- Changed: Performance tab now opens Takeoff or Landing OPT directly based on your flight phase, with Brief and collapsible Departure/Arrival Settings drawers built in and live Landing OPT sync with crew flaps and autobrake preferences
+- Changed: Profile tab renamed to Enroute with live cruise status and charts moved to the top, collapsible setup drawers below, and a live Cruise Strip added on the Flight page
 
 1.4.0
 - Added: Full Flight Engineer support for the optional 4-Reserve fuel tank retrofit (Reserve Tanks 2 & 3), including flaps-up transfer, lateral balance monitoring, 342 kt speed protection, and after-landing valve closure
