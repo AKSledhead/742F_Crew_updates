@@ -1,7 +1,7 @@
-64/lin.xpl|9598536
-64/mac.xpl|13762720
-64/win.xpl|6447616
-changelog.txt|22928
+64/lin.xpl|9844360
+64/mac.xpl|14060560
+64/win.xpl|6585856
+changelog.txt|26372
 Kai Tak Restore.7z|17489
 LICENSE.txt|1280
 speech/lin/libvosk.so|25986496
@@ -32,15 +32,15 @@ voice/american/male_2/lines.pak|6207255
 voice/american/male_2/voice.txt|17
 voice/american/male_3/lines.pak|7133054
 voice/american/male_3/voice.txt|17
-voice/british/female_2/lines.pak|7434559
+voice/british/female_2/lines.pak|7434677
 voice/british/female_2/voice.txt|18
-voice/british/female_3/lines.pak|7973720
+voice/british/female_3/lines.pak|7972997
 voice/british/female_3/voice.txt|18
-voice/british/male_1/lines.pak|6621322
+voice/british/male_1/lines.pak|6621792
 voice/british/male_1/voice.txt|16
-voice/british/male_2/lines.pak|6860860
+voice/british/male_2/lines.pak|6860693
 voice/british/male_2/voice.txt|16
-voice/british/male_3/lines.pak|7854417
+voice/british/male_3/lines.pak|7854125
 voice/british/male_3/voice.txt|16
 voice/EU/lines.pak|6547540
 voice/UK/lines.pak|7463044

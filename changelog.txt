@@ -1,4 +1,24 @@
-﻿1.4.0
+﻿1.5.0
+- Added: Automatic Felis AutoSave and Manual Save/Load synchronization so reloading a saved Felis flight restores your crew flight phase, completed checklists and flows, SimBrief flight plan and weights, V-speeds, and cruise step-climb and fuel-check state
+- Added: In-cruise Jump-to-Waypoint awareness so repositioning forward along the route re-anchors fuel checks, ETA, and waypoint tracking cleanly without resetting your flight phase
+- Fixed: Heavy Flaps 20 and Flaps 10 departures (Normal and NADP-2) now hold takeoff thrust until Flaps 5 and cap initial climb rate at 800 fpm after acceleration height so the airplane accelerates cleanly instead of pitching steeply into climb thrust at 1,200 ft AGL
+- Fixed: Takeoff and Landing performance calculators and the Approach briefing now sync airport METAR surface wind, temperature, and altimeter instead of reading cruise-altitude air at Top of Descent
+- Changed: Auto step climbs now use the +/-1,000 ft midpoint rule (stepping up once true optimum reaches 1,000 ft below the next hemispheric level and within the cruise thrust ceiling), and the Profile page displays true weight-optimum altitude
+- Changed: Takeoff settings Departure nav button now auto-labels as FMS or INS based on the installed navigation system
+- Changed: Flight Engineer panel background lighting now turns off from taxi-out through taxi-in for a darker flight deck while keeping integral gauge lighting on
+- Fixed: Body gear steering no longer disarms prematurely on breakaway thrust before turning onto the runway; it now waits until aligned within 10 degrees of runway heading
+- Added: One-click Load into airplane button on the SimBrief OFP card to send payload and block fuel directly to Felis Fast Load (including Reserve 2 & 3 when equipped)
+- Added: First Officer visual CMA-9000 right-CDU and Delco PMS programming from the SimBrief OFP card (with optional Captain EXEC pause, live progress banner, and Cancel control) when Modern Avionics is installed
+- Added: Cruise arrival weather watch that alerts on deterioration into IFR or LIFR and refreshes Landing performance weather without changing planned landing weight
+- Added: Modern Avionics Flight-page status card for unread CMA-9000 CPDLC and ACARS alerts, 3-channel autoland status (LAND 2, LAND 3, ROLLOUT, and downgrade warnings), PMS and VNAV alerts, and EIDS engine exceedances, plus 4-Column FMA and Save Layout to Livery controls in Settings
+- Changed: Performance tab now opens Takeoff or Landing OPT directly based on your flight phase, with Brief and collapsible Departure/Arrival Settings drawers built in and live Landing OPT sync with crew flaps and autobrake preferences
+- Changed: Profile tab renamed to Enroute with live cruise status and charts moved to the top, collapsible setup drawers below, and a live Cruise Strip added on the Flight page
+- Added: First Officer parking brake set and parking brake off callouts below 15 kt on the ground
+- Changed: JT9D-7J starts now engage the alternate ignition system in FLT START alongside today's system in GND START, releasing both on starter cutout
+- Changed: Flight Engineer fuel heat on JT9D-7J sets switches to AUTO in flight approaching +5 C (off above +8 C or below 10,000 ft on descent), runs 10-minute outboard cycles at -5 C, and repeats cold-fuel taxi cycles every 30 minutes
+- Fixed: JT9D-7J oil quantity check no longer triggers false low-oil holds at 4.0 to 4.5 gallons
+
+1.4.0
 - Added: Full Flight Engineer support for the optional 4-Reserve fuel tank retrofit (Reserve Tanks 2 & 3), including flaps-up transfer, lateral balance monitoring, 342 kt speed protection, and after-landing valve closure
 - Added: Flight-page Reserve 2 & 3 fuel card with Fill, Match SimBrief (following the Boeing 747-200 loading order and rebalancing the center wing tank), and Empty controls, plus live transfer progress and 342 kt overspeed alerts
 - Added: Automatic Captain and First Officer airspeed indicator NORM / AUX FUEL (342 kt) selector switching in preflight and automatic reset to NORM once Reserve 2 & 3 empty
