@@ -1,6 +1,6 @@
-64/lin.xpl|9852552
+64/lin.xpl|9844360
 64/mac.xpl|14060560
-64/win.xpl|6588928
+64/win.xpl|6584320
 changelog.txt|26372
 Kai Tak Restore.7z|17489
 LICENSE.txt|1280
