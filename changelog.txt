@@ -1,4 +1,12 @@
-﻿1.5.0
+﻿1.5.1
+- Added: Full support for the Collins WXR-700X weather radar when Modern Avionics is active, including taxi, after-landing, and shutdown OFF/0-degree settings, runway lineup WX+T/+4-degree/CAL/STAB setup, WX+T or WX mode acceptance, and altitude-scheduled automatic tilt with manual override detection
+- Changed: Engine start now hands off cleanly from the Flight Engineer calling N2 ("Ten percent." on CF6, "Twenty percent." or "Max motoring." on JT9D) to the First Officer calling "Fuel on." and moving the start lever to IDLE, with recorded clips across all eight Studio voice packs
+- Changed: Repeated checklist responses ("Checked", "Set", and "Checked and set") now rotate across natural variations ("Check", "Verified", "Confirmed", "All set", and "Set and checked") without repeating the same response back-to-back
+- Changed: Takeoff stabilizer trim readout now shows the active green band (NOSE UP, MID, or NOSE DN) in both Boeing OPT and Classic View, and JT9D takeoffs now calculate and set the Green Band selector switch automatically
+- Removed: "Load into airplane" Felis Fast Load button from the SimBrief card (F/O Program FMS, F/O Program PMS, and the Reserve 2 and 3 fuel card remain unchanged)
+- Fixed: Jumping back from Descent to Climb or Cruise in the Phase list now clears the descent fuel state so the Flight Engineer transitions normally from Center to Mains 2 and 3, keeps cruise lateral fuel balancing active, and does not open Reserves 1 and 4 early
+
+1.5.0
 - Added: Automatic Felis AutoSave and Manual Save/Load synchronization so reloading a saved Felis flight restores your crew flight phase, completed checklists and flows, SimBrief flight plan and weights, V-speeds, and cruise step-climb and fuel-check state
 - Added: In-cruise Jump-to-Waypoint awareness so repositioning forward along the route re-anchors fuel checks, ETA, and waypoint tracking cleanly without resetting your flight phase
 - Fixed: Heavy Flaps 20 and Flaps 10 departures (Normal and NADP-2) now hold takeoff thrust until Flaps 5 and cap initial climb rate at 800 fpm after acceleration height so the airplane accelerates cleanly instead of pitching steeply into climb thrust at 1,200 ft AGL
