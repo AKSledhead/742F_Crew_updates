@@ -1,7 +1,7 @@
-64/lin.xpl|1381076736
-64/mac.xpl|3331058826
-64/win.xpl|142867752
-changelog.txt|3443120524
+64/lin.xpl|1413522794
+64/mac.xpl|3162755281
+64/win.xpl|2702895047
+changelog.txt|3510555575
 Kai Tak Restore.7z|2872075855
 LICENSE.txt|1865953047
 speech/lin/libvosk.so|2841509028
