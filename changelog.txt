@@ -1,4 +1,8 @@
-﻿1.5.2
+﻿1.5.3
+- Fixed: Jumping to a waypoint or repositioning in cruise no longer triggers false pressurisation rate-limit or pack-trip abnormal warnings from X-Plane's instantaneous pressure change; the Flight Engineer now quietly resets jump-induced latches once settled while genuine failures still trigger normal abnormal alerts
+- Fixed: Restored the missing "Sixty knots." callout during landing rollout across all flight-deck voice packs
+
+1.5.2
 - Added: Full Sperry FMCS support when Modern Avionics is active (alongside CMA-9000), including takeoff VNAV handoff, First Officer right-CDU programming, step climbs, descent T/D tracking, runway mismatch alerts, and Sperry VNAV / Sperry FMCS labels
 - Added: Runway mismatch warning on the Flight page and in Takeoff and Landing OPT whenever your FMC, CMA-9000, or Sperry FMCS departure or arrival runway disagrees with OPT or the approach briefing, with a one-click sync button
 - Changed: Landing OPT, Classic View Landing, and the Arrival Settings drawer now stay in two-way sync with the approach briefing runway for the active arrival airport (without overwriting it when checking an alternate)
