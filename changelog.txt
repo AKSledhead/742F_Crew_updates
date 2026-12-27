@@ -1,4 +1,11 @@
-﻿1.5.1
+﻿1.5.2
+- Added: Full Sperry FMCS support when Modern Avionics is active (alongside CMA-9000), including takeoff VNAV handoff, First Officer right-CDU programming, step climbs, descent T/D tracking, runway mismatch alerts, and Sperry VNAV / Sperry FMCS labels
+- Added: Runway mismatch warning on the Flight page and in Takeoff and Landing OPT whenever your FMC, CMA-9000, or Sperry FMCS departure or arrival runway disagrees with OPT or the approach briefing, with a one-click sync button
+- Changed: Landing OPT, Classic View Landing, and the Arrival Settings drawer now stay in two-way sync with the approach briefing runway for the active arrival airport (without overwriting it when checking an alternate)
+- Fixed: First Officer no longer calls "Localizer alive." while passing an ILS beam at cruise or high descent altitudes; the callout now waits until within 7,000 ft above field elevation, on Radio nav source, and inbound within 60 degrees of the front course
+- Fixed: Replaced a deprecated X-Plane 12 flap dataref read and suppressed a false missing-dataref log line when 742F Crew is dormant on the Felis 747-200 Passenger aircraft
+
+1.5.1
 - Added: Full support for the Collins WXR-700X weather radar when Modern Avionics is active, including taxi, after-landing, and shutdown OFF/0-degree settings, runway lineup WX+T/+4-degree/CAL/STAB setup, WX+T or WX mode acceptance, and altitude-scheduled automatic tilt with manual override detection
 - Changed: Engine start now hands off cleanly from the Flight Engineer calling N2 ("Ten percent." on CF6, "Twenty percent." or "Max motoring." on JT9D) to the First Officer calling "Fuel on." and moving the start lever to IDLE, with recorded clips across all eight Studio voice packs
 - Changed: Repeated checklist responses ("Checked", "Set", and "Checked and set") now rotate across natural variations ("Check", "Verified", "Confirmed", "All set", and "Set and checked") without repeating the same response back-to-back
