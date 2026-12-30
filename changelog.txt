@@ -1,3 +1,10 @@
+1.5.5.6
+- Added: Filled all 75 missing callouts across the legacy EU, UK, and US voice packs (including landing altitude callouts, sixty knots, localizer/glideslope captured, tailwind/crosswind, autopilot/autothrottle off, parking brake, engine start cues, and checklist response variations)
+- Fixed: After-landing flow now stows the speedbrake lever and retracts flaps to UP when clearing the runway
+- Fixed: Automatic approach flaps no longer extend early on a transient low-airspeed frame while loading a saved flight
+- Fixed: Securing the airplane on APU or ground power now leaves equipment cooling on while AC power remains on the buses, preventing the equipment cooling low-airflow horn at the gate
+- Fixed: Flight controls rudder check now registers full rudder travel reliably on pedals with response curves, slight end-stop deadzones, or plugin yaw overrides without rudder trim blocking neutral detection
+
 1.5.5.5
 - Changed: Rolls-Royce RB211-524C2 and -524D4 callouts, abnormal alerts, QRH entries, and logs now use EGT instead of TGT to match the 747-200 flight deck gauges
 

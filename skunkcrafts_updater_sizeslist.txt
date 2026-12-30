@@ -1,7 +1,7 @@
 64/lin.xpl|10049368
-64/mac.xpl|14406096
-64/win.xpl|6740992
-changelog.txt|32992
+64/mac.xpl|14422480
+64/win.xpl|6742016
+changelog.txt|33909
 Kai Tak Restore.7z|17489
 LICENSE.txt|1280
 speech/lin/libvosk.so|25986496
@@ -42,5 +42,5 @@ voice/british/male_2/lines.pak|7245122
 voice/british/male_2/voice.txt|16
 voice/british/male_3/lines.pak|8244725
 voice/british/male_3/voice.txt|16
-voice/EU/lines.pak|6547540
-voice/UK/lines.pak|7463044
+voice/EU/lines.pak|7226000
+voice/UK/lines.pak|8243381
