@@ -1,3 +1,6 @@
+1.5.5.5
+- Changed: Rolls-Royce RB211-524C2 and -524D4 callouts, abnormal alerts, QRH entries, and logs now use EGT instead of TGT to match the 747-200 flight deck gauges
+
 1.5.5.4
 - Fixed: Custom and skipped step climbs entered on the ground before starting the crew are now preserved when you click Start
 - Fixed: Reloading or clearing a SimBrief flight plan now refreshes matching custom route fixes, drops stale fixes from a previous route, and keeps off-route coordinates intact
@@ -13,10 +16,10 @@
 - Fixed: Go-around gear and flap retractions no longer trigger false Reserve brake low pressure or Hydraulic low pressure warnings while hydraulic pressure rebuilds; genuine low-pressure faults still alert after pressure recovery
 
 1.5.5.1
-- Added: Automatic Flight Engineer dry-motor cooling before fuel introduction on JT9D, CF6, and RB211 engines whenever residual start temperature is high, holding fuel off until EGT or TGT cools into the safe range (up to 60 seconds while cooling, or stopping at 30 seconds if temperature does not drop)
+- Added: Automatic Flight Engineer dry-motor cooling before fuel introduction on JT9D, CF6, and RB211 engines whenever residual start temperature is high, holding fuel off until EGT cools into the safe range (up to 60 seconds while cooling, or stopping at 30 seconds if temperature does not drop)
 - Added: Dedicated hung start, no light-up, and no oil pressure abnormal start detection and callouts across all engine types
-- Added: Rolls-Royce RB211-524C2 and RB211-524D4 three-spool start callouts (N3 rising and TGT light-up), in-flight TGT, N1/N2/N3, and oil limit monitoring, and RB211 takeoff and climb performance tables in the EFB Calculator
-- Changed: Updated the high residual start temperature callout to "Residual E-G-T high, motoring first." on JT9D and CF6 aircraft and "Residual T-G-T high, motoring first." on RB211 aircraft
+- Added: Rolls-Royce RB211-524C2 and RB211-524D4 three-spool start callouts (N3 rising and EGT light-up), in-flight EGT, N1/N2/N3, and oil limit monitoring, and RB211 takeoff and climb performance tables in the EFB Calculator
+- Changed: Updated the high residual start temperature callout to "Residual E-G-T high, motoring first." across all engine types
 - Fixed: Disabled JT9D manual fuel-heat cycling on Rolls-Royce RB211 aircraft
 
 1.5.5
