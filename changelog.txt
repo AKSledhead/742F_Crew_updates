@@ -1,3 +1,8 @@
+1.5.5.3
+- Added: Pilots can now add, remove, and override custom step climb waypoints directly in the Planned Steps card on the Enroute page, picking from SimBrief route fixes or entering any navdata fix or oceanic coordinate (such as 52N040W) with a target flight level
+- Added: Custom step climbs appear on the Vertical Profile chart, Next Climb card, and Flight page Cruise Strip, persist across saved flights, and automatically respect aircraft weight limits, top-of-descent distance guards, turbulence holds, and ATC requests
+- Changed: Renamed the Follow SimBrief step climb mode to Planned steps on the Enroute page (and automatically select Planned steps when you add a custom step climb)
+
 1.5.5.2
 - Fixed: First Officer "One thousand to go." altitude alert now triggers reliably from the airplane's altitude alert signal and airborne MCP altitude window even when the physical panel lamp stays dark or dimmed (such as during Modern Avionics or PMS climbs)
 - Fixed: Go-around gear and flap retractions no longer trigger false Reserve brake low pressure or Hydraulic low pressure warnings while hydraulic pressure rebuilds; genuine low-pressure faults still alert after pressure recovery
