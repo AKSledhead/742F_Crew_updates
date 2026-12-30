@@ -1,3 +1,8 @@
+1.5.5.7
+- Changed: First Officer now calls "Flaps one." instead of "Flaps one, green light." when Flaps 1 is selected during climb; "Green light." remains on the Taxi and Before Landing checklists
+- Fixed: "One thousand to go." no longer repeats at ~600 ft to go on slow high-altitude climbs, and no longer triggers falsely from cruise altitude-deviation flashes or jump-to-waypoint pressure steps
+- Fixed: Flight Engineer now automatically raises pressurization flight altitude (FLT ALT) to cruise + 1,000 ft when climbing manually, under PMS/VNAV, or after a cruise reposition, preventing pressurization rate-limit trips at higher cruise levels
+
 1.5.5.6
 - Added: Filled all 75 missing callouts across the legacy EU, UK, and US voice packs (including landing altitude callouts, sixty knots, localizer/glideslope captured, tailwind/crosswind, autopilot/autothrottle off, parking brake, engine start cues, and checklist response variations)
 - Fixed: After-landing flow now stows the speedbrake lever and retracts flaps to UP when clearing the runway
