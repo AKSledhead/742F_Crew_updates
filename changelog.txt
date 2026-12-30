@@ -1,3 +1,8 @@
+1.5.5.4
+- Fixed: Custom and skipped step climbs entered on the ground before starting the crew are now preserved when you click Start
+- Fixed: Reloading or clearing a SimBrief flight plan now refreshes matching custom route fixes, drops stale fixes from a previous route, and keeps off-route coordinates intact
+- Fixed: Improved navdata fix lookup, short oceanic coordinate entry (such as 52N40W), Vertical Profile drawing past top of descent, and narrow-window wrapping in the Planned Steps card
+
 1.5.5.3
 - Added: Pilots can now add, remove, and override custom step climb waypoints directly in the Planned Steps card on the Enroute page, picking from SimBrief route fixes or entering any navdata fix or oceanic coordinate (such as 52N040W) with a target flight level
 - Added: Custom step climbs appear on the Vertical Profile chart, Next Climb card, and Flight page Cruise Strip, persist across saved flights, and automatically respect aircraft weight limits, top-of-descent distance guards, turbulence holds, and ATC requests
