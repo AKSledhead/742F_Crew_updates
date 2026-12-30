@@ -1,3 +1,7 @@
+1.5.5.2
+- Fixed: First Officer "One thousand to go." altitude alert now triggers reliably from the airplane's altitude alert signal and airborne MCP altitude window even when the physical panel lamp stays dark or dimmed (such as during Modern Avionics or PMS climbs)
+- Fixed: Go-around gear and flap retractions no longer trigger false Reserve brake low pressure or Hydraulic low pressure warnings while hydraulic pressure rebuilds; genuine low-pressure faults still alert after pressure recovery
+
 1.5.5.1
 - Added: Automatic Flight Engineer dry-motor cooling before fuel introduction on JT9D, CF6, and RB211 engines whenever residual start temperature is high, holding fuel off until EGT or TGT cools into the safe range (up to 60 seconds while cooling, or stopping at 30 seconds if temperature does not drop)
 - Added: Dedicated hung start, no light-up, and no oil pressure abnormal start detection and callouts across all engine types
