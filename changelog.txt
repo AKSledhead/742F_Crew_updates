@@ -1,3 +1,7 @@
+1.5.5.8
+- Fixed: Live engine swaps between JT9D, CF6-50, and RB211 in 742 Crew: Flight Deck Upgrade now immediately update the Performance Calculator, thrust limits, and engine failure monitoring without needing to reload the aircraft or manually re-select the engine type
+- Fixed: Changing engine types mid-session clears any prior RB211 temperature or oil pressure warning latches cleanly so stale alerts do not carry over to the new engines
+
 1.5.5.7
 - Changed: First Officer now calls "Flaps one." instead of "Flaps one, green light." when Flaps 1 is selected during climb; "Green light." remains on the Taxi and Before Landing checklists
 - Fixed: "One thousand to go." no longer repeats at ~600 ft to go on slow high-altitude climbs, and no longer triggers falsely from cruise altitude-deviation flashes or jump-to-waypoint pressure steps
