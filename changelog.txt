@@ -1,3 +1,7 @@
+1.5.5.10
+- Added: Rolls-Royce RB211-524C2 and -524D4 takeoff thrust selection in the Performance Calculator, supporting Auto Flex (assumed temperature), explicit Flex temperature entry, Full Rated EPR, Rating I (-0.05 EPR), Rating II (-0.10 EPR), Manual EPR DECR (0.00 to 0.25), and Auto Best thrust search
+- Fixed: Selecting an RB211 derate in the Performance Calculator or in the cockpit now properly recalculates required runway distance, runway and climb weight limits, and weight margin instead of evaluating the derated EPR against full-thrust performance, and displays a caution whenever a cockpit EPR derate is set below the safe takeoff EPR
+
 1.5.5.9
 - Added: Optional Engine Fuel Valve (ENG VALVE 1 to 4) preflight cycle during Flight Engineer fuel preflight when Preflight system tests is enabled on the ground with all four engines shut down (supporting both the 4-Reserve pushbuttons and the stock guarded switches)
 - Changed: Flight Engineer and First Officer multi-switch panel sweeps now move switches one by one at a natural pace instead of all at once, with subtle human timing variation on test holds and visual waits for motorized valve transit lights and pump pressure lights
