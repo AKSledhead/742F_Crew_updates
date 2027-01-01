@@ -1,3 +1,8 @@
+1.5.5.9
+- Added: Optional Engine Fuel Valve (ENG VALVE 1 to 4) preflight cycle during Flight Engineer fuel preflight when Preflight system tests is enabled on the ground with all four engines shut down (supporting both the 4-Reserve pushbuttons and the stock guarded switches)
+- Changed: Flight Engineer and First Officer multi-switch panel sweeps now move switches one by one at a natural pace instead of all at once, with subtle human timing variation on test holds and visual waits for motorized valve transit lights and pump pressure lights
+- Changed: First Officer 1,000 ft, 500 ft, 50 to 10 ft flare countdowns, and Minimums callouts now yield automatically whenever Classic or Modern GPWS radio altitude callouts are active in 742 Crew: Flight Deck Upgrade
+
 1.5.5.8
 - Fixed: Live engine swaps between JT9D, CF6-50, and RB211 in 742 Crew: Flight Deck Upgrade now immediately update the Performance Calculator, thrust limits, and engine failure monitoring without needing to reload the aircraft or manually re-select the engine type
 - Fixed: Changing engine types mid-session clears any prior RB211 temperature or oil pressure warning latches cleanly so stale alerts do not carry over to the new engines
