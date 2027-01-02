@@ -1,3 +1,12 @@
+1.5.5.11
+- Added: Wet, standing water, slush, wet snow, dry snow, compacted snow, and icy runway performance calculations across JT9D, CF6-50, and RB211 in the Performance Calculator, including minimum control speed (Vmcg), brake energy (Vmbe), anti-skid inoperative, single-pack, slope, and quick-turnaround brake cooling limits
+- Fixed: Flight Engineer fuel preflight now leaves all four engine fuel valves open (with guards closed) instead of inverted closed, resolving engines failing to light off after preflight
+- Fixed: Quick Reference Handbook procedures for Runaway Stabilizer, Alternate Gear Extension (wing, then body, then nose), and Fuel Jettison now open their safety guards and covers before moving the switches, and momentary bus-tie and outflow valve switches now release back to neutral
+- Fixed: Body gear steering now moves the switch before closing the guard when disarming and opens the guard before arming
+- Fixed: First Officer descent preparation now switches both HSIs to RADIO instead of INS so VHF and ILS guidance stays selected for approach
+- Fixed: Start valve switch and guard now disarm and close automatically once all four engines are running
+- Fixed: Pilot-override leave-alone settings for packs, APU, and fuel switches now respect manual pilot control cleanly
+
 1.5.5.10
 - Added: Rolls-Royce RB211-524C2 and -524D4 takeoff thrust selection in the Performance Calculator, supporting Auto Flex (assumed temperature), explicit Flex temperature entry, Full Rated EPR, Rating I (-0.05 EPR), Rating II (-0.10 EPR), Manual EPR DECR (0.00 to 0.25), and Auto Best thrust search
 - Fixed: Selecting an RB211 derate in the Performance Calculator or in the cockpit now properly recalculates required runway distance, runway and climb weight limits, and weight margin instead of evaluating the derated EPR against full-thrust performance, and displays a caution whenever a cockpit EPR derate is set below the safe takeoff EPR
